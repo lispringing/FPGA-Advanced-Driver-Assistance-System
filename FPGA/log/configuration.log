@@ -14151,3 +14151,294 @@
 [Debug] [2026-5-18 21:55:14] COMMAND[Program] execute successfully, takes 2.0 secs.
 [Debug] [2026-5-18 21:55:14] End to send programming cmd.
 [Info] [2026-5-18 22:02:10] /***************************End Configration***************************/
+[Info] [2026-9-11 17:55:29] /***************************Start Configuration***************************/
+[Info] [2026-9-11 17:55:29] Path: D:/PDS_2022.1/bin
+[Info] [2026-9-11 17:55:29] Version: 99559
+[Info] [2026-9-11 17:55:30] Current Path: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA
+[Info] [2026-9-11 17:55:30] PDS Dir Path: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA
+[Info] [2026-9-11 17:55:32] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-9-11 17:55:32] Client Local host name:???
+[Debug] [2026-9-11 17:55:32] Client Local Address:192.168.101.32
+[Debug] [2026-9-11 17:55:32] Server Address:127.0.0.1, Port:65420
+[Info] [2026-9-11 17:55:33] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-9-11 17:55:33] Finish.
+[Info] [2026-9-11 17:55:33] Connect server succeeded
+[Debug] [2026-9-11 17:55:33] Send RPC:1
+[Debug] [2026-9-11 17:55:33] Send cmd [check version information:40005] OK
+[Debug] [2026-9-11 17:55:34] Send RPC:2
+[Debug] [2026-9-11 17:55:34] Send cmd [get_cable_paras:40011] OK
+[Debug] [2026-9-11 17:55:34] Begin to send initialize chain cmd...
+[Debug] [2026-9-11 17:55:34] Send RPC:3
+[Debug] [2026-9-11 17:55:34] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-11 17:55:34] End to send initialize chain cmd.
+[Debug] [2026-9-11 17:55:34] COMMAND[check version information] execute successfully, takes 1.7 secs.
+[Debug] [2026-9-11 17:55:36] COMMAND[get_cable_paras] execute successfully, takes 1.9 secs.
+[Debug] [2026-9-11 17:55:37] begin the exec of open cable cmd...
+[Debug] [2026-9-11 17:55:37] Begin to deal with chain from server...
+[Debug] [2026-9-11 17:55:37] Begin to set user chain...
+[Debug] [2026-9-11 17:55:37] End to set user chain.
+[Debug] [2026-9-11 17:55:37] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 17:55:37] End to update graphic item and tree item ...
+[Info] [2026-9-11 17:55:40] set OpenLastPath: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA/generate_bitstream/FPGA.sbit
+[Debug] [2026-9-11 17:55:40] begin to get device info from CFG file...
+[Debug] [2026-9-11 17:55:40] end to get device info from CFG file...
+[Debug] [2026-9-11 17:55:40] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 17:55:40] End to update graphic item and tree item ...
+[Debug] [2026-9-11 17:55:40] End to deal wiht chain from server.
+[Debug] [2026-9-11 17:55:40] end the exec of open cable cmd.
+[Debug] [2026-9-11 17:55:40] COMMAND[Open config cable] execute successfully, takes 5.1 secs.
+[Debug] [2026-9-11 17:55:41] Begin to send programming cmd...
+[Debug] [2026-9-11 17:55:41] Send RPC:4
+[Debug] [2026-9-11 17:55:41] Begin to send program data.
+[Debug] [2026-9-11 17:55:41] End to send program data.
+[Debug] [2026-9-11 17:55:41] Send cmd [Program:20002] OK
+[Debug] [2026-9-11 17:55:41] The value of Progress is 6
+[Debug] [2026-9-11 17:55:41] The value of Progress is 10
+[Debug] [2026-9-11 17:55:41] The value of Progress is 15
+[Debug] [2026-9-11 17:55:41] The value of Progress is 20
+[Debug] [2026-9-11 17:55:41] The value of Progress is 25
+[Debug] [2026-9-11 17:55:42] The value of Progress is 30
+[Debug] [2026-9-11 17:55:42] The value of Progress is 35
+[Debug] [2026-9-11 17:55:42] The value of Progress is 40
+[Debug] [2026-9-11 17:55:42] The value of Progress is 45
+[Debug] [2026-9-11 17:55:42] The value of Progress is 50
+[Debug] [2026-9-11 17:55:42] The value of Progress is 55
+[Debug] [2026-9-11 17:55:42] The value of Progress is 60
+[Debug] [2026-9-11 17:55:42] The value of Progress is 65
+[Debug] [2026-9-11 17:55:42] The value of Progress is 70
+[Debug] [2026-9-11 17:55:42] The value of Progress is 75
+[Debug] [2026-9-11 17:55:42] The value of Progress is 80
+[Debug] [2026-9-11 17:55:43] The value of Progress is 85
+[Debug] [2026-9-11 17:55:43] The value of Progress is 90
+[Debug] [2026-9-11 17:55:43] The value of Progress is 95
+[Debug] [2026-9-11 17:55:43] The value of Progress is 100
+[Debug] [2026-9-11 17:55:43] COMMAND[Program] execute successfully, takes 2.4 secs.
+[Debug] [2026-9-11 17:55:43] End to send programming cmd.
+[Debug] [2026-9-11 17:57:04] Begin to send initialize chain cmd...
+[Debug] [2026-9-11 17:57:04] Send RPC:5
+[Debug] [2026-9-11 17:57:04] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-11 17:57:04] End to send initialize chain cmd.
+[Debug] [2026-9-11 17:57:05] begin the exec of open cable cmd...
+[Debug] [2026-9-11 17:57:05] Begin to deal with chain from server...
+[Debug] [2026-9-11 17:57:05] Begin to set user chain...
+[Debug] [2026-9-11 17:57:05] End to set user chain.
+[Debug] [2026-9-11 17:57:05] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 17:57:05] End to update graphic item and tree item ...
+[Info] [2026-9-11 17:57:06] set OpenLastPath: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA/generate_bitstream/FPGA.sbit
+[Debug] [2026-9-11 17:57:06] begin to get device info from CFG file...
+[Debug] [2026-9-11 17:57:06] end to get device info from CFG file...
+[Debug] [2026-9-11 17:57:06] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 17:57:06] End to update graphic item and tree item ...
+[Debug] [2026-9-11 17:57:06] End to deal wiht chain from server.
+[Debug] [2026-9-11 17:57:06] end the exec of open cable cmd.
+[Debug] [2026-9-11 17:57:06] COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2026-9-11 17:57:08] Begin to send programming cmd...
+[Debug] [2026-9-11 17:57:08] Send RPC:6
+[Debug] [2026-9-11 17:57:08] Begin to send program data.
+[Debug] [2026-9-11 17:57:08] End to send program data.
+[Debug] [2026-9-11 17:57:08] Send cmd [Program:20002] OK
+[Debug] [2026-9-11 17:57:08] The value of Progress is 6
+[Debug] [2026-9-11 17:57:08] The value of Progress is 10
+[Debug] [2026-9-11 17:57:08] The value of Progress is 15
+[Debug] [2026-9-11 17:57:09] The value of Progress is 20
+[Debug] [2026-9-11 17:57:09] The value of Progress is 25
+[Debug] [2026-9-11 17:57:09] The value of Progress is 30
+[Debug] [2026-9-11 17:57:09] The value of Progress is 35
+[Debug] [2026-9-11 17:57:09] The value of Progress is 40
+[Debug] [2026-9-11 17:57:09] The value of Progress is 45
+[Debug] [2026-9-11 17:57:09] The value of Progress is 50
+[Debug] [2026-9-11 17:57:09] The value of Progress is 55
+[Debug] [2026-9-11 17:57:09] The value of Progress is 60
+[Debug] [2026-9-11 17:57:09] The value of Progress is 65
+[Debug] [2026-9-11 17:57:09] The value of Progress is 70
+[Debug] [2026-9-11 17:57:10] The value of Progress is 75
+[Debug] [2026-9-11 17:57:10] The value of Progress is 80
+[Debug] [2026-9-11 17:57:10] The value of Progress is 85
+[Debug] [2026-9-11 17:57:10] The value of Progress is 90
+[Debug] [2026-9-11 17:57:10] The value of Progress is 95
+[Debug] [2026-9-11 17:57:10] The value of Progress is 100
+[Debug] [2026-9-11 17:57:10] COMMAND[Program] execute successfully, takes 2.4 secs.
+[Debug] [2026-9-11 17:57:10] End to send programming cmd.
+[Debug] [2026-9-11 17:58:44] Begin to send programming cmd...
+[Debug] [2026-9-11 17:58:44] Send RPC:7
+[Debug] [2026-9-11 17:58:44] Begin to send program data.
+[Debug] [2026-9-11 17:58:44] End to send program data.
+[Debug] [2026-9-11 17:58:44] Send cmd [Program:20002] OK
+[Debug] [2026-9-11 17:58:45] The value of Progress is 6
+[Debug] [2026-9-11 17:58:45] The value of Progress is 10
+[Debug] [2026-9-11 17:58:45] The value of Progress is 15
+[Debug] [2026-9-11 17:58:45] The value of Progress is 20
+[Debug] [2026-9-11 17:58:45] The value of Progress is 25
+[Debug] [2026-9-11 17:58:45] The value of Progress is 30
+[Debug] [2026-9-11 17:58:45] The value of Progress is 35
+[Debug] [2026-9-11 17:58:46] The value of Progress is 40
+[Debug] [2026-9-11 17:58:46] The value of Progress is 45
+[Debug] [2026-9-11 17:58:46] The value of Progress is 50
+[Debug] [2026-9-11 17:58:46] The value of Progress is 55
+[Debug] [2026-9-11 17:58:46] The value of Progress is 60
+[Debug] [2026-9-11 17:58:46] The value of Progress is 65
+[Debug] [2026-9-11 17:58:46] The value of Progress is 70
+[Debug] [2026-9-11 17:58:46] The value of Progress is 75
+[Debug] [2026-9-11 17:58:46] The value of Progress is 80
+[Debug] [2026-9-11 17:58:46] The value of Progress is 85
+[Debug] [2026-9-11 17:58:46] The value of Progress is 90
+[Debug] [2026-9-11 17:58:47] The value of Progress is 95
+[Debug] [2026-9-11 17:58:47] The value of Progress is 100
+[Debug] [2026-9-11 17:58:47] COMMAND[Program] execute successfully, takes 2.4 secs.
+[Debug] [2026-9-11 17:58:47] End to send programming cmd.
+[Debug] [2026-9-11 17:59:50] Begin to send programming cmd...
+[Debug] [2026-9-11 17:59:50] Send RPC:8
+[Debug] [2026-9-11 17:59:50] Begin to send program data.
+[Debug] [2026-9-11 17:59:50] End to send program data.
+[Debug] [2026-9-11 17:59:50] Send cmd [Program:20002] OK
+[Debug] [2026-9-11 17:59:51] The value of Progress is 6
+[Debug] [2026-9-11 17:59:51] The value of Progress is 10
+[Debug] [2026-9-11 17:59:51] The value of Progress is 15
+[Debug] [2026-9-11 17:59:51] The value of Progress is 20
+[Debug] [2026-9-11 17:59:51] The value of Progress is 25
+[Debug] [2026-9-11 17:59:51] The value of Progress is 30
+[Debug] [2026-9-11 17:59:51] The value of Progress is 35
+[Debug] [2026-9-11 17:59:51] The value of Progress is 40
+[Debug] [2026-9-11 17:59:51] The value of Progress is 45
+[Debug] [2026-9-11 17:59:51] The value of Progress is 50
+[Debug] [2026-9-11 17:59:51] The value of Progress is 55
+[Debug] [2026-9-11 17:59:52] The value of Progress is 60
+[Debug] [2026-9-11 17:59:52] The value of Progress is 65
+[Debug] [2026-9-11 17:59:52] The value of Progress is 70
+[Debug] [2026-9-11 17:59:52] The value of Progress is 75
+[Debug] [2026-9-11 17:59:52] The value of Progress is 80
+[Debug] [2026-9-11 17:59:52] The value of Progress is 85
+[Debug] [2026-9-11 17:59:52] The value of Progress is 90
+[Debug] [2026-9-11 17:59:52] The value of Progress is 95
+[Debug] [2026-9-11 17:59:52] The value of Progress is 100
+[Debug] [2026-9-11 17:59:53] COMMAND[Program] execute successfully, takes 2.4 secs.
+[Debug] [2026-9-11 17:59:53] End to send programming cmd.
+[Info] [2026-9-11 18:01:28] /***************************End Configration***************************/
+[Info] [2026-9-11 19:17:50] /***************************Start Configuration***************************/
+[Info] [2026-9-11 19:17:50] Path: D:/PDS_2022.1/bin
+[Info] [2026-9-11 19:17:50] Version: 99559
+[Info] [2026-9-11 19:17:51] Current Path: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA
+[Info] [2026-9-11 19:17:51] PDS Dir Path: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA
+[Info] [2026-9-11 19:17:53] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-9-11 19:17:53] Client Local host name:???
+[Debug] [2026-9-11 19:17:53] Client Local Address:192.168.101.32
+[Debug] [2026-9-11 19:17:53] Server Address:127.0.0.1, Port:65420
+[Info] [2026-9-11 19:17:53] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-9-11 19:17:53] Finish.
+[Info] [2026-9-11 19:17:53] Connect server succeeded
+[Debug] [2026-9-11 19:17:53] Send RPC:1
+[Debug] [2026-9-11 19:17:53] Send cmd [check version information:40005] OK
+[Debug] [2026-9-11 19:17:54] Send RPC:2
+[Debug] [2026-9-11 19:17:54] Send cmd [get_cable_paras:40011] OK
+[Debug] [2026-9-11 19:17:54] Begin to send initialize chain cmd...
+[Debug] [2026-9-11 19:17:54] Send RPC:3
+[Debug] [2026-9-11 19:17:54] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-11 19:17:54] End to send initialize chain cmd.
+[Debug] [2026-9-11 19:17:54] COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-9-11 19:17:55] COMMAND[get_cable_paras] execute successfully, takes 1.2 secs.
+[Debug] [2026-9-11 19:17:56] begin the exec of open cable cmd...
+[Debug] [2026-9-11 19:17:56] Begin to deal with chain from server...
+[Debug] [2026-9-11 19:17:56] Begin to set user chain...
+[Debug] [2026-9-11 19:17:56] End to set user chain.
+[Debug] [2026-9-11 19:17:56] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 19:17:56] End to update graphic item and tree item ...
+[Info] [2026-9-11 19:17:58] set OpenLastPath: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA/generate_bitstream/FPGA.sbit
+[Debug] [2026-9-11 19:17:58] begin to get device info from CFG file...
+[Debug] [2026-9-11 19:17:58] end to get device info from CFG file...
+[Debug] [2026-9-11 19:17:58] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 19:17:58] End to update graphic item and tree item ...
+[Debug] [2026-9-11 19:17:58] End to deal wiht chain from server.
+[Debug] [2026-9-11 19:17:58] end the exec of open cable cmd.
+[Debug] [2026-9-11 19:17:58] COMMAND[Open config cable] execute successfully, takes 3.5 secs.
+[Debug] [2026-9-11 19:17:59] Begin to send programming cmd...
+[Debug] [2026-9-11 19:17:59] Send RPC:4
+[Debug] [2026-9-11 19:17:59] Begin to send program data.
+[Debug] [2026-9-11 19:17:59] End to send program data.
+[Debug] [2026-9-11 19:17:59] Send cmd [Program:20002] OK
+[Debug] [2026-9-11 19:17:59] The value of Progress is 6
+[Debug] [2026-9-11 19:17:59] The value of Progress is 10
+[Debug] [2026-9-11 19:17:59] The value of Progress is 15
+[Debug] [2026-9-11 19:17:59] The value of Progress is 20
+[Debug] [2026-9-11 19:18:00] The value of Progress is 25
+[Debug] [2026-9-11 19:18:00] The value of Progress is 30
+[Debug] [2026-9-11 19:18:00] The value of Progress is 35
+[Debug] [2026-9-11 19:18:00] The value of Progress is 40
+[Debug] [2026-9-11 19:18:00] The value of Progress is 45
+[Debug] [2026-9-11 19:18:00] The value of Progress is 50
+[Debug] [2026-9-11 19:18:00] The value of Progress is 55
+[Debug] [2026-9-11 19:18:00] The value of Progress is 60
+[Debug] [2026-9-11 19:18:00] The value of Progress is 65
+[Debug] [2026-9-11 19:18:00] The value of Progress is 70
+[Debug] [2026-9-11 19:18:00] The value of Progress is 75
+[Debug] [2026-9-11 19:18:00] The value of Progress is 80
+[Debug] [2026-9-11 19:18:01] The value of Progress is 85
+[Debug] [2026-9-11 19:18:01] The value of Progress is 90
+[Debug] [2026-9-11 19:18:01] The value of Progress is 95
+[Debug] [2026-9-11 19:18:01] The value of Progress is 100
+[Debug] [2026-9-11 19:18:01] COMMAND[Program] execute successfully, takes 2.4 secs.
+[Debug] [2026-9-11 19:18:01] End to send programming cmd.
+[Info] [2026-9-11 19:21:02] /***************************End Configration***************************/
+[Info] [2026-9-11 19:22:02] /***************************Start Configuration***************************/
+[Info] [2026-9-11 19:22:02] Path: D:/PDS_2022.1/bin
+[Info] [2026-9-11 19:22:02] Version: 99559
+[Info] [2026-9-11 19:22:03] Current Path: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA
+[Info] [2026-9-11 19:22:03] PDS Dir Path: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA
+[Info] [2026-9-11 19:22:05] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2026-9-11 19:22:05] Client Local host name:???
+[Debug] [2026-9-11 19:22:05] Client Local Address:192.168.101.32
+[Debug] [2026-9-11 19:22:05] Server Address:127.0.0.1, Port:65420
+[Info] [2026-9-11 19:22:05] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2026-9-11 19:22:05] Finish.
+[Info] [2026-9-11 19:22:05] Connect server succeeded
+[Debug] [2026-9-11 19:22:05] Send RPC:1
+[Debug] [2026-9-11 19:22:05] Send cmd [check version information:40005] OK
+[Debug] [2026-9-11 19:22:06] Send RPC:2
+[Debug] [2026-9-11 19:22:06] Send cmd [get_cable_paras:40011] OK
+[Debug] [2026-9-11 19:22:06] Begin to send initialize chain cmd...
+[Debug] [2026-9-11 19:22:06] Send RPC:3
+[Debug] [2026-9-11 19:22:06] Send cmd [Open config cable:20001] OK
+[Debug] [2026-9-11 19:22:06] End to send initialize chain cmd.
+[Debug] [2026-9-11 19:22:06] COMMAND[check version information] execute successfully, takes 0.7 secs.
+[Debug] [2026-9-11 19:22:07] COMMAND[get_cable_paras] execute successfully, takes 1.2 secs.
+[Debug] [2026-9-11 19:22:08] begin the exec of open cable cmd...
+[Debug] [2026-9-11 19:22:08] Begin to deal with chain from server...
+[Debug] [2026-9-11 19:22:08] Begin to set user chain...
+[Debug] [2026-9-11 19:22:08] End to set user chain.
+[Debug] [2026-9-11 19:22:08] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 19:22:08] End to update graphic item and tree item ...
+[Info] [2026-9-11 19:22:10] set OpenLastPath: C:/Users/26385/Desktop/FPGA-Advanced-Driver-Assistance-System/FPGA/generate_bitstream/FPGA.sbit
+[Debug] [2026-9-11 19:22:10] begin to get device info from CFG file...
+[Debug] [2026-9-11 19:22:10] end to get device info from CFG file...
+[Debug] [2026-9-11 19:22:10] Begin to update graphic item and tree item ...
+[Debug] [2026-9-11 19:22:10] End to update graphic item and tree item ...
+[Debug] [2026-9-11 19:22:10] End to deal wiht chain from server.
+[Debug] [2026-9-11 19:22:10] end the exec of open cable cmd.
+[Debug] [2026-9-11 19:22:10] COMMAND[Open config cable] execute successfully, takes 3.7 secs.
+[Debug] [2026-9-11 19:22:11] Begin to send programming cmd...
+[Debug] [2026-9-11 19:22:11] Send RPC:4
+[Debug] [2026-9-11 19:22:11] Begin to send program data.
+[Debug] [2026-9-11 19:22:11] End to send program data.
+[Debug] [2026-9-11 19:22:11] Send cmd [Program:20002] OK
+[Debug] [2026-9-11 19:22:11] The value of Progress is 6
+[Debug] [2026-9-11 19:22:11] The value of Progress is 10
+[Debug] [2026-9-11 19:22:11] The value of Progress is 15
+[Debug] [2026-9-11 19:22:11] The value of Progress is 20
+[Debug] [2026-9-11 19:22:11] The value of Progress is 25
+[Debug] [2026-9-11 19:22:11] The value of Progress is 30
+[Debug] [2026-9-11 19:22:12] The value of Progress is 35
+[Debug] [2026-9-11 19:22:12] The value of Progress is 40
+[Debug] [2026-9-11 19:22:12] The value of Progress is 45
+[Debug] [2026-9-11 19:22:12] The value of Progress is 50
+[Debug] [2026-9-11 19:22:12] The value of Progress is 55
+[Debug] [2026-9-11 19:22:12] The value of Progress is 60
+[Debug] [2026-9-11 19:22:12] The value of Progress is 65
+[Debug] [2026-9-11 19:22:12] The value of Progress is 70
+[Debug] [2026-9-11 19:22:12] The value of Progress is 75
+[Debug] [2026-9-11 19:22:12] The value of Progress is 80
+[Debug] [2026-9-11 19:22:12] The value of Progress is 85
+[Debug] [2026-9-11 19:22:12] The value of Progress is 90
+[Debug] [2026-9-11 19:22:13] The value of Progress is 95
+[Debug] [2026-9-11 19:22:13] The value of Progress is 100
+[Debug] [2026-9-11 19:22:13] COMMAND[Program] execute successfully, takes 2.5 secs.
+[Debug] [2026-9-11 19:22:13] End to send programming cmd.
+[Info] [2026-9-11 19:22:20] /***************************End Configration***************************/

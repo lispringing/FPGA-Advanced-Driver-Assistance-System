@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>盘古50K(PGL50H) ↔ RK3568 PCIe 高速视频传输架构</title>
+</head>
+<body style="margin:0;padding:12px;background:#F4F3EE;font-family:'Roboto','PingFang SC','Segoe UI',Arial,sans-serif;">
+<div style="background-color:transparent;box-sizing:border-box;max-width:1080px;margin:0 auto;">
+<svg viewBox="0 0 1060 668" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="盘古50K与RK3568的PCIe高速视频传输架构示意图">
+  <defs>
+    <marker id="ahR" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1A1B1C"/>
+    </marker>
+    <marker id="ahL" markerWidth="10" markerHeight="10" refX="2" refY="3" orient="auto">
+      <path d="M8,0 L0,3 L8,6 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="ahD" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9EACEA"/>
+    </marker>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="530" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#1A1B1C">盘古50K（PGL50H）↔ RK3568 PCIe 高速视频传输架构</text>
+  <text x="530" y="48" text-anchor="middle" font-size="12" fill="#6B7280">角色：RK3568 = Root Complex（主机）｜盘古50K = Endpoint（设备）｜链路：PCIe Gen2 ×1/×2（5GT/s）｜图为数据/控制通路示意</text>
+
+  <!-- 左板：盘古50K -->
+  <rect x="18" y="64" width="402" height="488" rx="14" fill="#FFFFFF" stroke="#E4E3DD"/>
+  <rect x="18" y="64" width="402" height="42" rx="14" fill="#A3D5E8"/>
+  <rect x="18" y="86" width="402" height="20" fill="#A3D5E8"/>
+  <text x="36" y="90" font-size="14" font-weight="600" fill="#1A1B1C">盘古50K 开发板 · PGL50H（Endpoint）</text>
+  <text x="36" y="116" font-size="10.5" fill="#6B7280">PGL50H：PCIe Gen2×4 硬核 · HSSTLP×4 · DDR3 32bit（硬件手册）</text>
+
+  <!-- m1 视频输入 -->
+  <rect x="34" y="132" width="168" height="52" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="118" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">HDMI IN（MS7200）</text>
+  <text x="118" y="172" text-anchor="middle" font-size="10.5" fill="#6B7280">1080p 输入</text>
+  <rect x="214" y="132" width="172" height="52" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="300" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">CMOS1/2（OV5640）</text>
+  <text x="300" y="172" text-anchor="middle" font-size="10.5" fill="#6B7280">I2C 寄存器配置</text>
+  <line x1="220" y1="184" x2="220" y2="200" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- m2 视频处理链 -->
+  <rect x="34" y="202" width="352" height="46" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="210" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">视频处理链：rgb2yuv · 灰度 · 增强 · 缩放</text>
+  <text x="210" y="240" text-anchor="middle" font-size="10.5" fill="#6B7280">1920×1080 → 960×540（PIXEL 32bit）</text>
+  <line x1="220" y1="248" x2="220" y2="264" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- m3 DDR3 -->
+  <rect x="34" y="266" width="352" height="46" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="210" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">DDR3 帧缓存（AXI · 32bit · 25.6Gb/s）</text>
+  <text x="210" y="304" text-anchor="middle" font-size="10.5" fill="#6B7280">读写 FIFO + PLL（ipcore 已有）</text>
+  <line x1="220" y1="312" x2="220" y2="328" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- m4 AXI/DMA -->
+  <rect x="34" y="330" width="168" height="52" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="118" y="353" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">axi_m_arbitration + axi_m</text>
+  <text x="118" y="370" text-anchor="middle" font-size="10.5" fill="#6B7280">AXI 读突发（len=8）</text>
+  <rect x="214" y="330" width="172" height="52" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="300" y="353" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">pcie_dma_ctrl（DMA 引擎）</text>
+  <text x="300" y="370" text-anchor="middle" font-size="10.5" fill="#6B7280">描述符 · 打包 MWr TLP</text>
+  <line x1="220" y1="382" x2="220" y2="398" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- m5 PCIe 硬核 -->
+  <rect x="34" y="400" width="168" height="60" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="118" y="425" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">PCIe IP 硬核</text>
+  <text x="118" y="443" text-anchor="middle" font-size="10.5" fill="#6B7280">pcie_test · Gen2×2</text>
+  <text x="118" y="456" text-anchor="middle" font-size="10.5" fill="#6B7280">1×AXIS-M + 3×AXIS-S</text>
+  <rect x="214" y="400" width="172" height="60" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="300" y="425" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">HSST 收发器 + 软PHY</text>
+  <text x="300" y="443" text-anchor="middle" font-size="10.5" fill="#6B7280">差分 TX/RX ×2（6.375G）</text>
+  <text x="300" y="456" text-anchor="middle" font-size="10.5" fill="#6B7280">IP 外部 RAM（DRM18K）</text>
+
+  <!-- m6 金手指 -->
+  <rect x="34" y="474" width="352" height="58" rx="10" fill="rgba(163,213,232,0.35)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="210" y="498" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">PCIe ×2 金手指（标准 PCIe 卡型）</text>
+  <text x="210" y="516" text-anchor="middle" font-size="10.5" fill="#6B7280">可直插 PC ×4 槽 / M.2→PCIe 转接卡</text>
+
+  <!-- 右板：RK3568 -->
+  <rect x="640" y="64" width="402" height="488" rx="14" fill="#FFFFFF" stroke="#E4E3DD"/>
+  <rect x="640" y="64" width="402" height="42" rx="14" fill="#A3D5E8"/>
+  <rect x="640" y="86" width="402" height="20" fill="#A3D5E8"/>
+  <text x="658" y="90" font-size="14" font-weight="600" fill="#1A1B1C">RK3568 主机（Root Complex）</text>
+  <text x="658" y="116" font-size="10.5" fill="#6B7280">PCIe2.1×1（pcie2x1）或 PCIe3.0×2（M.2，向下兼容 Gen2）</text>
+
+  <!-- r1 -->
+  <rect x="656" y="132" width="352" height="52" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="832" y="155" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">PCIe 控制器（dw-pcie / pcie-rockchip）</text>
+  <text x="832" y="172" text-anchor="middle" font-size="10.5" fill="#6B7280">pcie2x1@fe260000（×1）· pcie3x2（×2）</text>
+  <line x1="830" y1="184" x2="830" y2="200" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- r2 -->
+  <rect x="656" y="202" width="352" height="46" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="832" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">内核驱动：枚举 FPGA EP</text>
+  <text x="832" y="240" text-anchor="middle" font-size="10.5" fill="#6B7280">lspci 可见 VID/DID · 分配 BAR / IRQ</text>
+  <line x1="830" y1="248" x2="830" y2="264" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- r3 -->
+  <rect x="656" y="266" width="168" height="46" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="740" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">DMA 缓冲（CMA）</text>
+  <text x="740" y="304" text-anchor="middle" font-size="10.5" fill="#6B7280">物理连续 · 一致性映射</text>
+  <rect x="836" y="266" width="172" height="46" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="922" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">UIO / 字符驱动</text>
+  <text x="922" y="304" text-anchor="middle" font-size="10.5" fill="#6B7280">mmap + poll</text>
+  <line x1="830" y1="312" x2="830" y2="328" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- r4 -->
+  <rect x="656" y="330" width="352" height="52" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="832" y="353" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">ADAS 应用（用户态）</text>
+  <text x="832" y="370" text-anchor="middle" font-size="10.5" fill="#6B7280">取帧 · 显示 · 检测算法</text>
+  <line x1="830" y1="382" x2="830" y2="398" stroke="#1A1B1C" stroke-width="2" marker-end="url(#ahR)"/>
+
+  <!-- r5 -->
+  <rect x="656" y="400" width="168" height="60" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="740" y="425" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">中断处理</text>
+  <text x="740" y="443" text-anchor="middle" font-size="10.5" fill="#6B7280">INTx（先）· MSI（后）</text>
+  <text x="740" y="456" text-anchor="middle" font-size="10.5" fill="#6B7280">帧完成通知</text>
+  <rect x="836" y="400" width="172" height="60" rx="10" fill="rgba(163,213,232,0.18)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="922" y="425" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">BAR0 寄存器（APB/DBI）</text>
+  <text x="922" y="443" text-anchor="middle" font-size="10.5" fill="#6B7280">描述符 · 控制/状态</text>
+  <text x="922" y="456" text-anchor="middle" font-size="10.5" fill="#6B7280">uart2apb 桥</text>
+
+  <!-- r6 -->
+  <rect x="656" y="474" width="352" height="58" rx="10" fill="rgba(163,213,232,0.35)" stroke="rgba(26,27,28,0.15)"/>
+  <text x="832" y="498" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">系统内存（DDR）· 帧缓冲</text>
+  <text x="832" y="516" text-anchor="middle" font-size="10.5" fill="#6B7280">dma_alloc_coherent 物理地址下发 FPGA</text>
+
+  <!-- 中间三条通路 -->
+  <!-- ① 控制 -->
+  <line x1="640" y1="150" x2="424" y2="150" stroke="#6B7280" stroke-width="2" marker-end="url(#ahL)"/>
+  <text x="530" y="138" text-anchor="middle" font-size="11" fill="#1A1B1C">① 控制/描述符：BAR0 PIO（低速）</text>
+  <text x="530" y="166" text-anchor="middle" font-size="10" fill="#6B7280">主机→FPGA</text>
+
+  <!-- ② 数据 -->
+  <line x1="424" y1="280" x2="638" y2="280" stroke="#1A1B1C" stroke-width="5" marker-end="url(#ahR)"/>
+  <text x="530" y="266" text-anchor="middle" font-size="12" font-weight="600" fill="#1A1B1C">② 视频帧数据：DMA MWr TLP</text>
+  <text x="530" y="300" text-anchor="middle" font-size="10" fill="#6B7280">FPGA→主机 DMA 缓冲</text>
+
+  <!-- 链路信息 -->
+  <rect x="436" y="336" width="188" height="36" rx="18" fill="#1A1B1C"/>
+  <text x="530" y="352" text-anchor="middle" font-size="11" fill="#FFFFFF">PCIe 链路 Gen2 ×1/×2 · 5GT/s</text>
+  <text x="530" y="366" text-anchor="middle" font-size="10" fill="#D9DEE8">refclk 100MHz（主机提供）</text>
+
+  <!-- ③ 中断 -->
+  <line x1="424" y1="440" x2="638" y2="440" stroke="#9EACEA" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#ahD)"/>
+  <text x="530" y="428" text-anchor="middle" font-size="11" fill="#1A1B1C">③ 帧完成中断（INTx / MSI）</text>
+
+  <!-- 图例 -->
+  <line x1="452" y1="494" x2="478" y2="494" stroke="#1A1B1C" stroke-width="4"/>
+  <text x="486" y="498" font-size="10.5" fill="#6B7280">实线＝数据/控制流</text>
+  <line x1="602" y1="494" x2="628" y2="494" stroke="#9EACEA" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="636" y="498" font-size="10.5" fill="#6B7280">虚线＝中断</text>
+
+  <!-- 带宽核算 -->
+  <rect x="18" y="564" width="1024" height="88" rx="12" fill="rgba(0,0,0,0.025)" stroke="rgba(0,0,0,0.08)"/>
+  <text x="36" y="586" font-size="12" font-weight="600" fill="#1A1B1C">带宽核算（按协议换算的标称值）</text>
+  <text x="36" y="608" font-size="11.5" fill="#1A1B1C">Gen2×1：理论 500MB/s（5GT/s × 8/10 编码）　·　Gen2×2：理论 1000MB/s</text>
+  <text x="36" y="628" font-size="11.5" fill="#1A1B1C">帧大小：1080p30 RGB32 ≈ 249MB/s　·　540p30 RGB32 ≈ 62MB/s（960×540，本项目缩放输出）</text>
+  <text x="36" y="646" font-size="11.5" font-weight="600" fill="#1A1B1C">结论：单路视频 ×1 即可满足；走 M.2 转接（×2）余量充足，可跑多路或未压缩原始帧</text>
+</svg>
+</div>
+</body>
+</html>
