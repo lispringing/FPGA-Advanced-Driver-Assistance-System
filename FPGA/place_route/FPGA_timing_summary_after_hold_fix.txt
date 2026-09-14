@@ -1,27 +1,30 @@
-Design Summary : All Constraints Met.
+Design Summary : Some Constraints Violated.
 
 Setup Summary(Slow Corner):
 ****************************************************************************************************
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                     13.276       0.000              0           1408
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              1.485       0.000              0           1313
- pix_clk_in             pix_clk_in                   0.468       0.000              0           1724
- ddrphy_clkin           ddrphy_clkin                 2.600       0.000              0          16468
+ ref_clk                ref_clk                     14.692       0.000              0            341
+ eth_rgmii_rxc_0        eth_rgmii_rxc_0              1.734       0.000              0            889
+ pix_clk_in             pix_clk_in                   2.080       0.000              0           1426
+ ddrphy_clkin           ddrphy_clkin                 2.562       0.000              0          16563
  ioclk0                 ioclk0                       1.692       0.000              0             24
  ioclk1                 ioclk1                       1.692       0.000              0             72
- pix_clk_out            pix_clk_out                  1.125       0.000              0           4426
- cmos1_pclk             cmos1_pclk                   9.886       0.000              0             60
- cmos1_pclk_16bit       cmos1_pclk_16bit            18.171       0.000              0            478
- cmos1_pclk             cmos1_pclk_16bit            10.892       0.000              0             18
- clk_25M                clk_25M                     36.810       0.000              0             31
+ pix_clk_out            pix_clk_out                  0.960       0.000              0           3574
+ cmos1_pclk             cmos1_pclk                   9.785       0.000              0             60
+ cmos2_pclk             cmos2_pclk                   9.421       0.000              0             60
+ cmos1_pclk_16bit       cmos1_pclk_16bit            18.841       0.000              0            246
+ cmos1_pclk             cmos1_pclk_16bit            10.810       0.000              0             18
+ cmos2_pclk_16bit       cmos2_pclk_16bit            17.612       0.000              0            246
+ cmos2_pclk             cmos2_pclk_16bit            14.988       0.000              0             18
+ clk_25M                clk_25M                     37.143       0.000              0             31
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                    94.462       0.000              0           1081
- DebugCore_JCLK         DebugCore_JCLK              23.753       0.000              0            357
- DebugCore_CAPTURE      DebugCore_JCLK              20.647       0.000              0             97
- DebugCore_JCLK         DebugCore_CAPTURE           47.816       0.000              0             16
+                                                    94.472       0.000              0           1088
+ DebugCore_JCLK         DebugCore_JCLK              23.661       0.000              0            258
+ DebugCore_CAPTURE      DebugCore_JCLK              20.208       0.000              0             96
+ DebugCore_JCLK         DebugCore_CAPTURE           47.880       0.000              0             16
 ====================================================================================================
 
 Hold Summary(Slow Corner):
@@ -29,23 +32,26 @@ Hold Summary(Slow Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                      0.254       0.000              0           1408
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              0.312       0.000              0           1313
- pix_clk_in             pix_clk_in                   0.342       0.000              0           1724
- ddrphy_clkin           ddrphy_clkin                 0.341       0.000              0          16468
+ ref_clk                ref_clk                      0.223       0.000              0            341
+ eth_rgmii_rxc_0        eth_rgmii_rxc_0              0.255       0.000              0            889
+ pix_clk_in             pix_clk_in                   0.324       0.000              0           1426
+ ddrphy_clkin           ddrphy_clkin                -0.288      -3.542             45          16563
  ioclk0                 ioclk0                       0.450       0.000              0             24
  ioclk1                 ioclk1                       0.450       0.000              0             72
- pix_clk_out            pix_clk_out                  0.314       0.000              0           4426
- cmos1_pclk             cmos1_pclk                   0.341       0.000              0             60
- cmos1_pclk_16bit       cmos1_pclk_16bit             0.252       0.000              0            478
- cmos1_pclk             cmos1_pclk_16bit             0.157       0.000              0             18
- clk_25M                clk_25M                      0.427       0.000              0             31
+ pix_clk_out            pix_clk_out                  0.311       0.000              0           3574
+ cmos1_pclk             cmos1_pclk                   0.311       0.000              0             60
+ cmos2_pclk             cmos2_pclk                   0.311       0.000              0             60
+ cmos1_pclk_16bit       cmos1_pclk_16bit             0.341       0.000              0            246
+ cmos1_pclk             cmos1_pclk_16bit            -0.161      -0.384              3             18
+ cmos2_pclk_16bit       cmos2_pclk_16bit             0.252       0.000              0            246
+ cmos2_pclk             cmos2_pclk_16bit            -5.399     -94.909             18             18
+ clk_25M                clk_25M                      0.371       0.000              0             31
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                     0.339       0.000              0           1081
- DebugCore_JCLK         DebugCore_JCLK               0.314       0.000              0            357
- DebugCore_CAPTURE      DebugCore_JCLK              24.757       0.000              0             97
- DebugCore_JCLK         DebugCore_CAPTURE            0.353       0.000              0             16
+                                                     0.287       0.000              0           1088
+ DebugCore_JCLK         DebugCore_JCLK               0.339       0.000              0            258
+ DebugCore_CAPTURE      DebugCore_JCLK              24.696       0.000              0             96
+ DebugCore_JCLK         DebugCore_CAPTURE            0.357       0.000              0             16
 ====================================================================================================
 
 Recovery Summary(Slow Corner):
@@ -53,15 +59,15 @@ Recovery Summary(Slow Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                     17.077       0.000              0            335
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              5.490       0.000              0            181
- pix_clk_in             pix_clk_in                   3.328       0.000              0             92
- ddrphy_clkin           ddrphy_clkin                 4.665       0.000              0           2501
- pix_clk_out            pix_clk_out                  1.717       0.000              0            294
- cmos1_pclk_16bit       cmos1_pclk_16bit            19.743       0.000              0             84
+ ref_clk                ref_clk                     14.875       0.000              0             66
+ pix_clk_in             pix_clk_in                   2.780       0.000              0             92
+ ddrphy_clkin           ddrphy_clkin                 4.318       0.000              0           2500
+ pix_clk_out            pix_clk_out                  3.488       0.000              0            214
+ cmos1_pclk_16bit       cmos1_pclk_16bit            20.388       0.000              0             42
+ cmos2_pclk_16bit       cmos2_pclk_16bit            20.742       0.000              0             42
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                    96.850       0.000              0              1
+                                                    96.917       0.000              0              1
 ====================================================================================================
 
 Removal Summary(Slow Corner):
@@ -69,15 +75,15 @@ Removal Summary(Slow Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                      0.268       0.000              0            335
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              0.919       0.000              0            181
- pix_clk_in             pix_clk_in                   1.414       0.000              0             92
- ddrphy_clkin           ddrphy_clkin                 0.398       0.000              0           2501
- pix_clk_out            pix_clk_out                  1.345       0.000              0            294
- cmos1_pclk_16bit       cmos1_pclk_16bit             1.572       0.000              0             84
+ ref_clk                ref_clk                     -0.516      -1.032              2             66
+ pix_clk_in             pix_clk_in                   1.250       0.000              0             92
+ ddrphy_clkin           ddrphy_clkin                 0.427       0.000              0           2500
+ pix_clk_out            pix_clk_out                  0.881       0.000              0            214
+ cmos1_pclk_16bit       cmos1_pclk_16bit             1.768       0.000              0             42
+ cmos2_pclk_16bit       cmos2_pclk_16bit             1.506       0.000              0             42
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                     1.231       0.000              0              1
+                                                     1.153       0.000              0              1
 ====================================================================================================
 
 Minimum Pulse Width Summary(Slow Corner):
@@ -92,23 +98,26 @@ Setup Summary(Fast Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                     15.298       0.000              0           1408
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              3.369       0.000              0           1313
- pix_clk_in             pix_clk_in                   2.150       0.000              0           1724
- ddrphy_clkin           ddrphy_clkin                 4.690       0.000              0          16468
+ ref_clk                ref_clk                     16.230       0.000              0            341
+ eth_rgmii_rxc_0        eth_rgmii_rxc_0              3.496       0.000              0            889
+ pix_clk_in             pix_clk_in                   3.272       0.000              0           1426
+ ddrphy_clkin           ddrphy_clkin                 4.690       0.000              0          16563
  ioclk0                 ioclk0                       1.834       0.000              0             24
  ioclk1                 ioclk1                       1.834       0.000              0             72
- pix_clk_out            pix_clk_out                  2.702       0.000              0           4426
- cmos1_pclk             cmos1_pclk                  10.412       0.000              0             60
- cmos1_pclk_16bit       cmos1_pclk_16bit            19.780       0.000              0            478
- cmos1_pclk             cmos1_pclk_16bit            11.166       0.000              0             18
- clk_25M                clk_25M                     37.721       0.000              0             31
+ pix_clk_out            pix_clk_out                  2.605       0.000              0           3574
+ cmos1_pclk             cmos1_pclk                  10.363       0.000              0             60
+ cmos2_pclk             cmos2_pclk                  10.125       0.000              0             60
+ cmos1_pclk_16bit       cmos1_pclk_16bit            20.334       0.000              0            246
+ cmos1_pclk             cmos1_pclk_16bit            11.132       0.000              0             18
+ cmos2_pclk_16bit       cmos2_pclk_16bit            19.375       0.000              0            246
+ cmos2_pclk             cmos2_pclk_16bit            13.950       0.000              0             18
+ clk_25M                clk_25M                     37.867       0.000              0             31
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                    96.063       0.000              0           1081
- DebugCore_JCLK         DebugCore_JCLK              24.105       0.000              0            357
- DebugCore_CAPTURE      DebugCore_JCLK              21.970       0.000              0             97
- DebugCore_JCLK         DebugCore_CAPTURE           48.322       0.000              0             16
+                                                    96.128       0.000              0           1088
+ DebugCore_JCLK         DebugCore_JCLK              24.026       0.000              0            258
+ DebugCore_CAPTURE      DebugCore_JCLK              21.667       0.000              0             96
+ DebugCore_JCLK         DebugCore_CAPTURE           48.375       0.000              0             16
 ====================================================================================================
 
 Hold Summary(Fast Corner):
@@ -116,23 +125,26 @@ Hold Summary(Fast Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                      0.251       0.000              0           1408
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              0.251       0.000              0           1313
- pix_clk_in             pix_clk_in                   0.257       0.000              0           1724
- ddrphy_clkin           ddrphy_clkin                 0.208       0.000              0          16468
+ ref_clk                ref_clk                      0.181       0.000              0            341
+ eth_rgmii_rxc_0        eth_rgmii_rxc_0              0.197       0.000              0            889
+ pix_clk_in             pix_clk_in                   0.235       0.000              0           1426
+ ddrphy_clkin           ddrphy_clkin                -0.259      -6.753             96          16563
  ioclk0                 ioclk0                       0.383       0.000              0             24
  ioclk1                 ioclk1                       0.383       0.000              0             72
- pix_clk_out            pix_clk_out                  0.252       0.000              0           4426
- cmos1_pclk             cmos1_pclk                   0.265       0.000              0             60
- cmos1_pclk_16bit       cmos1_pclk_16bit             0.195       0.000              0            478
- cmos1_pclk             cmos1_pclk_16bit             0.105       0.000              0             18
- clk_25M                clk_25M                      0.334       0.000              0             31
+ pix_clk_out            pix_clk_out                  0.239       0.000              0           3574
+ cmos1_pclk             cmos1_pclk                   0.239       0.000              0             60
+ cmos2_pclk             cmos2_pclk                   0.239       0.000              0             60
+ cmos1_pclk_16bit       cmos1_pclk_16bit             0.265       0.000              0            246
+ cmos1_pclk             cmos1_pclk_16bit            -0.098      -0.221              3             18
+ cmos2_pclk_16bit       cmos2_pclk_16bit             0.195       0.000              0            246
+ cmos2_pclk             cmos2_pclk_16bit            -3.389     -59.457             18             18
+ clk_25M                clk_25M                      0.300       0.000              0             31
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                     0.264       0.000              0           1081
- DebugCore_JCLK         DebugCore_JCLK               0.252       0.000              0            357
- DebugCore_CAPTURE      DebugCore_JCLK              24.973       0.000              0             97
- DebugCore_JCLK         DebugCore_CAPTURE            0.504       0.000              0             16
+                                                     0.192       0.000              0           1088
+ DebugCore_JCLK         DebugCore_JCLK               0.251       0.000              0            258
+ DebugCore_CAPTURE      DebugCore_JCLK              24.928       0.000              0             96
+ DebugCore_JCLK         DebugCore_CAPTURE            0.501       0.000              0             16
 ====================================================================================================
 
 Recovery Summary(Fast Corner):
@@ -140,15 +152,15 @@ Recovery Summary(Fast Corner):
                                                                           TNS Failing      TNS Total
  Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                     17.876       0.000              0            335
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              6.226       0.000              0            181
- pix_clk_in             pix_clk_in                   4.275       0.000              0             92
- ddrphy_clkin           ddrphy_clkin                 6.048       0.000              0           2501
- pix_clk_out            pix_clk_out                  3.160       0.000              0            294
- cmos1_pclk_16bit       cmos1_pclk_16bit            20.889       0.000              0             84
+ ref_clk                ref_clk                     16.293       0.000              0             66
+ pix_clk_in             pix_clk_in                   3.922       0.000              0             92
+ ddrphy_clkin           ddrphy_clkin                 5.814       0.000              0           2500
+ pix_clk_out            pix_clk_out                  4.388       0.000              0            214
+ cmos1_pclk_16bit       cmos1_pclk_16bit            21.369       0.000              0             42
+ cmos2_pclk_16bit       cmos2_pclk_16bit            21.610       0.000              0             42
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                    97.700       0.000              0              1
+                                                    97.719       0.000              0              1
 ====================================================================================================
 
 Removal Summary(Fast Corner):
@@ -156,15 +168,15 @@ Removal Summary(Fast Corner):
                                                                           THS Failing      THS Total
  Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
 ----------------------------------------------------------------------------------------------------
- ref_clk                ref_clk                      0.302       0.000              0            335
- eth_rgmii_rxc_0        eth_rgmii_rxc_0              0.641       0.000              0            181
- pix_clk_in             pix_clk_in                   0.991       0.000              0             92
- ddrphy_clkin           ddrphy_clkin                 0.250       0.000              0           2501
- pix_clk_out            pix_clk_out                  0.980       0.000              0            294
- cmos1_pclk_16bit       cmos1_pclk_16bit             1.100       0.000              0             84
+ ref_clk                ref_clk                     -0.005      -0.010              2             66
+ pix_clk_in             pix_clk_in                   0.886       0.000              0             92
+ ddrphy_clkin           ddrphy_clkin                 0.262       0.000              0           2500
+ pix_clk_out            pix_clk_out                  0.669       0.000              0            214
+ cmos1_pclk_16bit       cmos1_pclk_16bit             1.225       0.000              0             42
+ cmos2_pclk_16bit       cmos2_pclk_16bit             1.041       0.000              0             42
  ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
                         ref_clk|user_pll_cfg/u_pll_e3/CLKOUT0_Inferred
-                                                     0.927       0.000              0              1
+                                                     0.875       0.000              0              1
 ====================================================================================================
 
 Minimum Pulse Width Summary(Fast Corner):

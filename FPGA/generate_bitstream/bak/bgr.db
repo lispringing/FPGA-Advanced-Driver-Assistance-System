@@ -11,13 +11,13 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:18s</data>
-            <data>0h:0m:18s</data>
-            <data>0h:0m:20s</data>
-            <data>817</data>
+            <data>0h:0m:32s</data>
+            <data>0h:0m:32s</data>
+            <data>0h:0m:35s</data>
+            <data>769</data>
             <data>WINDOWS 10 x86_64</data>
-            <data>AMD Ryzen 9 7940HX with Radeon Graphics</data>
-            <data>15</data>
+            <data>AMD Ryzen 3 3200G with Radeon Vega Graphics</data>
+            <data>10</data>
         </row>
     </table>
     <general_container id="generate_bit_stream_settings">
@@ -33,7 +33,7 @@
                 </row>
                 <row>
                     <data>Top Module</data>
-                    <data>test_ddr</data>
+                    <data>FPGA</data>
                 </row>
             </table>
         </table_container>
