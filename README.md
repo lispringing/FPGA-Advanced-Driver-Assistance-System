@@ -26,3 +26,7 @@ python main.py --source 1.png          :: 图片
 python main.py --source 0              :: 摄像头
 python main.py --source 视频.mp4       :: 视频
 ```
+输入
+![](/img/road.png)
+输出
+![](/img/road1.png)
