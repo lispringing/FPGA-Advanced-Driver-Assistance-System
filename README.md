@@ -29,4 +29,4 @@ python main.py --source 视频.mp4       :: 视频
 输入
 ![](/img/road.png)
 输出
-![](/img/road1.png)
+![](/img/road1.jpg)
