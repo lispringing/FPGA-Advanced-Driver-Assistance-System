@@ -19,3 +19,10 @@
 | best.onnx | 训练完的模型 | 
 | main.py | 推理的脚本 | 
 | requirements.txt | python依赖(如果需要安装) | 
+
+运行
+```
+python main.py --source 1.png          :: 图片
+python main.py --source 0              :: 摄像头
+python main.py --source 视频.mp4       :: 视频
+```
