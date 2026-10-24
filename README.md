@@ -30,3 +30,8 @@ python main.py --source 视频.mp4       :: 视频
 ![](/img/road.png)
 输出
 ![](/img/road1.jpg)
+
+注意这里的灯框的最低相似值定为默认0.08，有可能会出现误检,可以调高阈值
+```
+python main.py --source 1.png --conf-light 0.1 (阈值调成0.1)
+```
