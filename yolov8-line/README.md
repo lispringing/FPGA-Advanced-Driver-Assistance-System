@@ -76,16 +76,41 @@ yolo predict model=best.pt source=test_images/
 yolo train model=yolov8s-seg.pt data=road.yaml epochs=100
 ```
 
+## 数据集
+
+训练数据整体积较大，**未包含在本仓库中**（`.gitignore` 已排除 `data/`），克隆后请自行放置。目录结构需与 `myseg.yaml` 配置一致：
+
+```
+data/split/
+├── images/
+│   ├── train/    # 训练图片
+│   ├── val/      # 验证图片
+│   └── test/     # 测试图片
+└── labels/
+    ├── train/    # 对应的 YOLO 分割标签（txt）
+    ├── val/
+    └── test/
+```
+
+标签为 YOLO 分割格式（每张图片对应一个同名 txt，每行一个目标），类别定义见 `myseg.yaml`。标签文件很小（KB 级），如需公开数据供复现，可只上传 `labels/` 加少量示例图。
+
 ## 项目结构
 
 ```
 YOLOv8-RoadSegmentation/
 ├── train.py            # 训练脚本
-├── predict.py          # 推理脚本
-├── data/               # 数据集配置
-├── models/             # 模型权重
-├── runs/               # 训练日志
-└── docs/               # 文档截图
+├── train_road.py       # 道路分割训练脚本（入口）
+├── predict_demo.py     # 推理演示
+├── lane_classifier.py  # 车道线分类/后处理
+├── export_onnx.py      # 导出 ONNX 模型
+├── verify_onnx.py      # ONNX 与 PyTorch 推理一致性验证
+├── myseg.yaml          # 数据集配置文件
+├── yolov8n-seg.pt      # 预训练权重
+├── data/               # 训练数据集（未上传，请自行放置）
+├── runs/               # 训练输出（未上传）
+├── docs/               # 文档截图
+├── Label/              # 数据集工具脚本
+└── rear/               # 后视场景应用
 ```
 
 ## 开源协议

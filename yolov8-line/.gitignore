@@ -10,8 +10,8 @@ runs/
 weights/*.pt
 *.onnx
 
-# === Data ===
-data/dataset_A/
+# === Data (训练数据集体积大，不上传 GitHub，请自行放置) ===
+data/
 
 # === IDE ===
 .idea/
