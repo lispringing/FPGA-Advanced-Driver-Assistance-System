@@ -1,0 +1,8 @@
+# road-yolo 依赖 (Python 3.10+)
+# ONNX 推理(默认): 只需要下面三个
+onnxruntime>=1.17
+opencv-python>=4.9.0
+numpy>=1.24
+
+# 仅当需要 .pt 交叉验证时才装 ultralytics (会连带安装 torch)
+# ultralytics>=8.3.0

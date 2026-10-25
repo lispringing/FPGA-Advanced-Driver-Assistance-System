@@ -11,6 +11,7 @@
 | FPGA | FPGA的相关代码 | 
 | yolov5-lights | 训练识别红绿灯＋行人用的文件夹 | 
 | yolo-onnx | python版识别红绿灯＋行人 | 
+| road-yolo | python版识别车道线 | 
 
 ## FPGA目录介绍
 
@@ -45,3 +46,19 @@ python main.py --source 视频.mp4       :: 视频
 ```
 python main.py --source 1.png --conf-light 0.1 (阈值调成0.1)
 ```
+
+
+## road-yolo目录介绍
+
+>基于yolov8实现车道线识别推理
+
+首先安装依赖
+```
+pip install -r requirements.txt
+```
+运行
+```
+python main.py --source 1.png          :: 图片
+```
+
+>需要注意的是这里使用了中央关注区（ROI）过滤，也就是
