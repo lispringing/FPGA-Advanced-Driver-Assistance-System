@@ -16,7 +16,7 @@
 
 ## yolo-onnx目录介绍
 
->这个是基于onnx模型来推理行人，红绿黄灯的文件目录(源模型还可以推理车和斑马线，但是代码没有调用)
+>这个是基于yolov5-onnx模型来推理行人，红绿黄灯的文件目录(源模型还可以推理车和斑马线，但是代码没有调用)
 
 | 文件 | 用处 | 
 | ---- | ---- | 
@@ -25,6 +25,10 @@
 | main.py | 推理的脚本 | 
 | requirements.txt | python依赖(如果需要安装) | 
 
+首先安装依赖
+```
+pip install -r requirements.txt
+```
 运行
 ```
 python main.py --source 1.png          :: 图片
