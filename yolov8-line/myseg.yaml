@@ -1,0 +1,12 @@
+# Train/val/test sets as
+# 1) dir: path/to/imgs,
+# 2) file: path/to/imgs.txt
+# 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: data/split       # 数据根目录（相对项目根）
+train: images/train    # 用于训练的图片数据
+val: images/val        # 用于验证的图片数据
+test: images/test      # 用于测试的图片数据
+ 
+# 类
+names:
+  0: sloid_line

@@ -10,6 +10,7 @@
 | img | 存放相关照片   |
 | FPGA | FPGA的相关代码 | 
 | yolov5-lights | 训练识别红绿灯＋行人用的文件夹 | 
+| yolov8-line | 识别车道线用的训练文件 | 
 | yolo-onnx | python版识别红绿灯＋行人 | 
 | road-yolo | python版识别车道线 | 
 
