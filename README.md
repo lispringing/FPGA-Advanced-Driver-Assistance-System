@@ -1,7 +1,7 @@
 # FPGA-Advanced-Driver-Assistance-System
 基于紫光同创盘古50K和RK3568(Arm)的高级辅助驾驶系统
 
->Made By 小春子大王
+>Made By 春子大王
 
 ## 项目总体介绍
 
@@ -9,6 +9,7 @@
 | ---- | ---- | 
 | img | 存放相关照片   |
 | FPGA | FPGA的相关代码 | 
+| yolov5-lights | 训练识别红绿灯＋行人用的文件夹 | 
 | yolo-onnx | python版识别红绿灯＋行人 | 
 
 ## FPGA目录介绍
