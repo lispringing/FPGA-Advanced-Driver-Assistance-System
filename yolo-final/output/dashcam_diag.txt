@@ -1,0 +1,38 @@
+==== dc_0_798.jpg 1280x720
+traffic: red=2
+  red conf=0.330 box=[462,56,482,176]
+  red conf=0.308 box=[425,102,506,131]
+lane 原始: 1 个候选
+  conf=0.552 cx=0.21 in_roi=False box=[185,456,348,547]
+==== dc_1_3193.jpg 1280x720
+traffic: person=1
+  person conf=0.450 box=[951,304,1002,339]
+lane 原始: 1 个候选
+  conf=0.906 cx=0.26 in_roi=False box=[122,321,541,549]
+==== dc_2_5587.jpg 1280x720
+traffic: zebra=1
+  zebra conf=0.543 box=[412,330,460,380]
+lane 原始: 5 个候选
+  conf=0.877 cx=0.17 in_roi=False box=[14,350,413,562]
+  conf=0.638 cx=0.15 in_roi=False box=[0,355,372,457]
+  conf=0.394 cx=0.40 in_roi=True box=[470,353,547,404]
+  conf=0.386 cx=0.86 in_roi=False box=[915,391,1279,435]
+  conf=0.274 cx=0.65 in_roi=True box=[787,528,872,569]
+==== dc_3_7982.jpg 1280x720
+traffic: red=1, green=1
+  red conf=0.173 box=[585,189,638,219]
+  green conf=0.376 box=[657,192,715,225]
+lane 原始: 1 个候选
+  conf=0.895 cx=0.25 in_roi=False box=[185,382,445,546]
+==== dc_4_10377.jpg 1280x720
+traffic: person=1
+  person conf=0.628 box=[847,310,875,351]
+lane 原始: 1 个候选
+  conf=0.325 cx=0.18 in_roi=False box=[0,325,466,445]
+==== dc_5_12772.jpg 1280x720
+traffic: 
+lane 原始: 4 个候选
+  conf=0.726 cx=0.28 in_roi=False box=[248,335,459,465]
+  conf=0.704 cx=0.83 in_roi=False box=[841,381,1280,459]
+  conf=0.662 cx=0.70 in_roi=False box=[519,341,1279,499]
+  conf=0.291 cx=0.16 in_roi=False box=[0,330,416,392]
