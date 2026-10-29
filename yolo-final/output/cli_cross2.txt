@@ -1,0 +1,3 @@
+﻿[traffic] 加载模型: C:\Users\26385\Desktop\FPGA-Advanced-Driver-Assistance-System\yolo-final\weights\traffic_best.onnx
+[cli] cross_2.jpg: 灯=无 | 车道线 左:solid 右:solid | 行驶
+[cli] 结果: C:\Users\26385\Desktop\FPGA-Advanced-Driver-Assistance-System\yolo-final\output\race_cli\cross_2_race.jpg

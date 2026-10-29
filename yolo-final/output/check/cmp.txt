@@ -1,0 +1,9 @@
+cross_2
+  main: {}  []
+  race: {}  []
+cross_1
+  main: {'person': 1, 'red': 4, 'green': 2}  [(0.37, 'person'), (0.51, 'red'), (0.32, 'red'), (0.25, 'red'), (0.19, 'red'), (0.9, 'green'), (0.77, 'green')]
+  race: {'person': 1, 'red': 4, 'green': 2}  [(0.37, 'person'), (0.51, 'red'), (0.32, 'red'), (0.25, 'red'), (0.19, 'red'), (0.9, 'green'), (0.77, 'green')]
+dc_3
+  main: {'red': 1, 'green': 1}  [(0.17, 'red'), (0.38, 'green')]
+  race: {'red': 1, 'green': 1}  [(0.17, 'red'), (0.38, 'green')]
